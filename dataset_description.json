@@ -1,0 +1,20 @@
+{
+    "dataset_name": "Japan Education and GDP Dataset",
+    "columns": [
+        {
+            "name": "Year",
+            "data_type": "Integer",
+            "description": "The year of the recorded data"
+        },
+        {
+            "name": "Primary Enrollment",
+            "data_type": "Float",
+            "description": "Primary school enrollment numbers in Japan"
+        },
+        {
+            "name": "GDP",
+            "data_type": "Float",
+            "description": "GDP per capita data for Japan"
+        }
+    ]
+}
